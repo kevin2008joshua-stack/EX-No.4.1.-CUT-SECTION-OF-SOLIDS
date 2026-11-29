@@ -90,7 +90,7 @@ counterbore depth.Save the completed engineering drawing.
 
 <img width="692" height="483" alt="image" src="https://github.com/user-attachments/assets/9c119a53-c0a0-44ce-88af-60896889b6a3" />
 
-<img width="956" height="662" alt="image" src="https://github.com/user-attachments/assets/c708b5ad-bdd5-4cfe-84d9-eacc359aded0" />
+<img width="1070" height="757" alt="image" src="https://github.com/user-attachments/assets/82afc175-6d1e-45b9-8401-ab33a22fb534" />
 
 ## RESULT:
 
